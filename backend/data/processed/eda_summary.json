@@ -1,0 +1,32 @@
+{
+  "num_trucks": 10,
+  "num_orders": 40,
+  "data_quality": {
+    "trucks_missing_capacity": 0,
+    "orders_missing_weight": 0,
+    "orders_with_invalid_time_window": 0
+  },
+  "stats": {
+    "truck_capacity_mean": 195.0,
+    "truck_capacity_std": 43.77975178854566,
+    "truck_capacity_min": 150.0,
+    "truck_capacity_max": 250.0,
+    "order_weight_mean": 28.625,
+    "order_weight_std": 15.274727745276106,
+    "order_weight_min": 10.0,
+    "order_weight_max": 60.0
+  },
+  "validation": {
+    "schema_issues": {
+      "trucks": [],
+      "orders": []
+    },
+    "feasibility_flags": {
+      "unassignable_orders": []
+    },
+    "outlier_summary": {
+      "truck_capacity_outliers": 0,
+      "order_weight_outliers": 0
+    }
+  }
+}

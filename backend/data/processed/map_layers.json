@@ -1,0 +1,852 @@
+{
+  "trucks": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "T001",
+          "capacity_kg": 150,
+          "truck_type": "medium",
+          "status": "available"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.58882,
+            12.976619
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "T002",
+          "capacity_kg": 200,
+          "truck_type": "medium",
+          "status": "available"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.591199,
+            12.972246
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "T003",
+          "capacity_kg": 250,
+          "truck_type": "medium",
+          "status": "available"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.59664,
+            12.977784
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "T004",
+          "capacity_kg": 150,
+          "truck_type": "medium",
+          "status": "available"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.589563,
+            12.979652
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "T005",
+          "capacity_kg": 200,
+          "truck_type": "medium",
+          "status": "available"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.588878,
+            12.974009
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "T006",
+          "capacity_kg": 250,
+          "truck_type": "medium",
+          "status": "available"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.594584,
+            12.97157
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "T007",
+          "capacity_kg": 150,
+          "truck_type": "medium",
+          "status": "available"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.590906,
+            12.969264
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "T008",
+          "capacity_kg": 200,
+          "truck_type": "medium",
+          "status": "available"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.595059,
+            12.976745
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "T009",
+          "capacity_kg": 250,
+          "truck_type": "medium",
+          "status": "available"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.595591,
+            12.971591
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "T010",
+          "capacity_kg": 150,
+          "truck_type": "medium",
+          "status": "available"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.588598,
+            12.978659
+          ]
+        }
+      }
+    ]
+  },
+  "orders": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O001",
+          "weight_kg": 30,
+          "earliest_delivery_min": 90,
+          "latest_delivery_min": 270,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.633792,
+            12.8616
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O002",
+          "weight_kg": 15,
+          "earliest_delivery_min": 240,
+          "latest_delivery_min": 360,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.661126,
+            13.017111
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O003",
+          "weight_kg": 10,
+          "earliest_delivery_min": 90,
+          "latest_delivery_min": 390,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.480077,
+            12.911151
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O004",
+          "weight_kg": 10,
+          "earliest_delivery_min": 60,
+          "latest_delivery_min": 360,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.580213,
+            12.922016
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O005",
+          "weight_kg": 40,
+          "earliest_delivery_min": 30,
+          "latest_delivery_min": 150,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.531953,
+            12.907012
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O006",
+          "weight_kg": 30,
+          "earliest_delivery_min": 0,
+          "latest_delivery_min": 300,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.480928,
+            13.057867
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O007",
+          "weight_kg": 30,
+          "earliest_delivery_min": 180,
+          "latest_delivery_min": 360,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.727781,
+            12.94596
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O008",
+          "weight_kg": 30,
+          "earliest_delivery_min": 30,
+          "latest_delivery_min": 210,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.466593,
+            12.910015
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O009",
+          "weight_kg": 40,
+          "earliest_delivery_min": 60,
+          "latest_delivery_min": 300,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.560755,
+            12.963828
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O010",
+          "weight_kg": 15,
+          "earliest_delivery_min": 60,
+          "latest_delivery_min": 240,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.512697,
+            12.91934
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O011",
+          "weight_kg": 25,
+          "earliest_delivery_min": 180,
+          "latest_delivery_min": 300,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.58389,
+            12.920049
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O012",
+          "weight_kg": 50,
+          "earliest_delivery_min": 120,
+          "latest_delivery_min": 240,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.685161,
+            13.047738
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O013",
+          "weight_kg": 40,
+          "earliest_delivery_min": 90,
+          "latest_delivery_min": 390,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.710887,
+            12.990977
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O014",
+          "weight_kg": 20,
+          "earliest_delivery_min": 120,
+          "latest_delivery_min": 300,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.702872,
+            13.009034
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O015",
+          "weight_kg": 50,
+          "earliest_delivery_min": 240,
+          "latest_delivery_min": 480,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.663525,
+            12.984247
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O016",
+          "weight_kg": 60,
+          "earliest_delivery_min": 30,
+          "latest_delivery_min": 150,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.7346,
+            12.888642
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O017",
+          "weight_kg": 50,
+          "earliest_delivery_min": 30,
+          "latest_delivery_min": 330,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.496736,
+            12.893808
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O018",
+          "weight_kg": 30,
+          "earliest_delivery_min": 0,
+          "latest_delivery_min": 120,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.621528,
+            12.967321
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O019",
+          "weight_kg": 30,
+          "earliest_delivery_min": 240,
+          "latest_delivery_min": 420,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.670175,
+            12.936807
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O020",
+          "weight_kg": 30,
+          "earliest_delivery_min": 60,
+          "latest_delivery_min": 180,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.4546,
+            13.027943
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O021",
+          "weight_kg": 25,
+          "earliest_delivery_min": 60,
+          "latest_delivery_min": 300,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.690757,
+            12.976774
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O022",
+          "weight_kg": 10,
+          "earliest_delivery_min": 180,
+          "latest_delivery_min": 480,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.605611,
+            13.041433
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O023",
+          "weight_kg": 30,
+          "earliest_delivery_min": 90,
+          "latest_delivery_min": 210,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.485195,
+            12.942249
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O024",
+          "weight_kg": 15,
+          "earliest_delivery_min": 300,
+          "latest_delivery_min": 420,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.700993,
+            13.0816
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O025",
+          "weight_kg": 20,
+          "earliest_delivery_min": 120,
+          "latest_delivery_min": 420,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.48985,
+            12.969047
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O026",
+          "weight_kg": 25,
+          "earliest_delivery_min": 120,
+          "latest_delivery_min": 420,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.71533,
+            13.035859
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O027",
+          "weight_kg": 15,
+          "earliest_delivery_min": 90,
+          "latest_delivery_min": 270,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.577084,
+            12.97914
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O028",
+          "weight_kg": 25,
+          "earliest_delivery_min": 90,
+          "latest_delivery_min": 210,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.548914,
+            12.996018
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O029",
+          "weight_kg": 15,
+          "earliest_delivery_min": 0,
+          "latest_delivery_min": 240,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.653062,
+            12.869681
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O030",
+          "weight_kg": 60,
+          "earliest_delivery_min": 90,
+          "latest_delivery_min": 270,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.598507,
+            12.922084
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O031",
+          "weight_kg": 50,
+          "earliest_delivery_min": 90,
+          "latest_delivery_min": 210,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.52213,
+            12.968496
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O032",
+          "weight_kg": 50,
+          "earliest_delivery_min": 300,
+          "latest_delivery_min": 420,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.6393,
+            12.940177
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O033",
+          "weight_kg": 15,
+          "earliest_delivery_min": 90,
+          "latest_delivery_min": 270,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.470759,
+            13.029404
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O034",
+          "weight_kg": 20,
+          "earliest_delivery_min": 120,
+          "latest_delivery_min": 420,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.60474,
+            12.889083
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O035",
+          "weight_kg": 15,
+          "earliest_delivery_min": 0,
+          "latest_delivery_min": 120,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.7,
+            12.873621
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O036",
+          "weight_kg": 20,
+          "earliest_delivery_min": 240,
+          "latest_delivery_min": 540,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.714613,
+            13.058154
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O037",
+          "weight_kg": 10,
+          "earliest_delivery_min": 60,
+          "latest_delivery_min": 360,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.513892,
+            12.951331
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O038",
+          "weight_kg": 60,
+          "earliest_delivery_min": 120,
+          "latest_delivery_min": 420,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.731215,
+            12.918917
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O039",
+          "weight_kg": 10,
+          "earliest_delivery_min": 0,
+          "latest_delivery_min": 240,
+          "priority": "medium"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.497287,
+            12.926434
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "O040",
+          "weight_kg": 20,
+          "earliest_delivery_min": 0,
+          "latest_delivery_min": 120,
+          "priority": "high"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            77.467809,
+            12.969407
+          ]
+        }
+      }
+    ]
+  }
+}

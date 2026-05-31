@@ -1,0 +1,12 @@
+{
+  "dataset_source": "generated_demo_data",
+  "domain": "Delivery Fleet - Trucks assigned to delivery orders",
+  "resource_entity": "Truck",
+  "request_entity": "DeliveryOrder",
+  "assignment_entity": "Generated later by allocation algorithms",
+  "num_trucks": 10,
+  "num_orders": 40,
+  "vehicle_capacity_from_source": 200,
+  "coordinate_note": "Solomon x/y coordinates were scaled into an approximate Bangalore latitude/longitude bounding box for local map visualization.",
+  "important_scope_note": "This dataset supports truck-to-order allocation. It does not represent full multi-stop route optimization."
+}

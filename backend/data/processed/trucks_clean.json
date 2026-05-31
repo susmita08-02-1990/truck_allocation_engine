@@ -1,0 +1,192 @@
+[
+  {
+    "truck_id": "T001",
+    "current_lat": 12.976619,
+    "current_lon": 77.58882,
+    "capacity_kg": 150,
+    "available_from_min": 0,
+    "available_to_min": 600,
+    "available_from": "08:00",
+    "available_to": "18:00",
+    "capabilities": [
+      "standard_delivery",
+      "dry_goods"
+    ],
+    "truck_type": "medium",
+    "status": "available",
+    "qa_flags": [],
+    "capacity_zscore": -1.0278724332962892,
+    "is_capacity_outlier": false
+  },
+  {
+    "truck_id": "T002",
+    "current_lat": 12.972246,
+    "current_lon": 77.591199,
+    "capacity_kg": 200,
+    "available_from_min": 0,
+    "available_to_min": 600,
+    "available_from": "08:00",
+    "available_to": "18:00",
+    "capabilities": [
+      "standard_delivery",
+      "dry_goods"
+    ],
+    "truck_type": "medium",
+    "status": "available",
+    "qa_flags": [],
+    "capacity_zscore": 0.11420804814403214,
+    "is_capacity_outlier": false
+  },
+  {
+    "truck_id": "T003",
+    "current_lat": 12.977784,
+    "current_lon": 77.59664,
+    "capacity_kg": 250,
+    "available_from_min": 0,
+    "available_to_min": 600,
+    "available_from": "08:00",
+    "available_to": "18:00",
+    "capabilities": [
+      "standard_delivery",
+      "dry_goods"
+    ],
+    "truck_type": "medium",
+    "status": "available",
+    "qa_flags": [],
+    "capacity_zscore": 1.2562885295843536,
+    "is_capacity_outlier": false
+  },
+  {
+    "truck_id": "T004",
+    "current_lat": 12.979652,
+    "current_lon": 77.589563,
+    "capacity_kg": 150,
+    "available_from_min": 0,
+    "available_to_min": 600,
+    "available_from": "08:00",
+    "available_to": "18:00",
+    "capabilities": [
+      "standard_delivery",
+      "dry_goods"
+    ],
+    "truck_type": "medium",
+    "status": "available",
+    "qa_flags": [],
+    "capacity_zscore": -1.0278724332962892,
+    "is_capacity_outlier": false
+  },
+  {
+    "truck_id": "T005",
+    "current_lat": 12.974009,
+    "current_lon": 77.588878,
+    "capacity_kg": 200,
+    "available_from_min": 0,
+    "available_to_min": 600,
+    "available_from": "08:00",
+    "available_to": "18:00",
+    "capabilities": [
+      "standard_delivery",
+      "dry_goods"
+    ],
+    "truck_type": "medium",
+    "status": "available",
+    "qa_flags": [],
+    "capacity_zscore": 0.11420804814403214,
+    "is_capacity_outlier": false
+  },
+  {
+    "truck_id": "T006",
+    "current_lat": 12.97157,
+    "current_lon": 77.594584,
+    "capacity_kg": 250,
+    "available_from_min": 0,
+    "available_to_min": 600,
+    "available_from": "08:00",
+    "available_to": "18:00",
+    "capabilities": [
+      "standard_delivery",
+      "dry_goods"
+    ],
+    "truck_type": "medium",
+    "status": "available",
+    "qa_flags": [],
+    "capacity_zscore": 1.2562885295843536,
+    "is_capacity_outlier": false
+  },
+  {
+    "truck_id": "T007",
+    "current_lat": 12.969264,
+    "current_lon": 77.590906,
+    "capacity_kg": 150,
+    "available_from_min": 0,
+    "available_to_min": 600,
+    "available_from": "08:00",
+    "available_to": "18:00",
+    "capabilities": [
+      "standard_delivery",
+      "dry_goods"
+    ],
+    "truck_type": "medium",
+    "status": "available",
+    "qa_flags": [],
+    "capacity_zscore": -1.0278724332962892,
+    "is_capacity_outlier": false
+  },
+  {
+    "truck_id": "T008",
+    "current_lat": 12.976745,
+    "current_lon": 77.595059,
+    "capacity_kg": 200,
+    "available_from_min": 0,
+    "available_to_min": 600,
+    "available_from": "08:00",
+    "available_to": "18:00",
+    "capabilities": [
+      "standard_delivery",
+      "dry_goods"
+    ],
+    "truck_type": "medium",
+    "status": "available",
+    "qa_flags": [],
+    "capacity_zscore": 0.11420804814403214,
+    "is_capacity_outlier": false
+  },
+  {
+    "truck_id": "T009",
+    "current_lat": 12.971591,
+    "current_lon": 77.595591,
+    "capacity_kg": 250,
+    "available_from_min": 0,
+    "available_to_min": 600,
+    "available_from": "08:00",
+    "available_to": "18:00",
+    "capabilities": [
+      "standard_delivery",
+      "dry_goods"
+    ],
+    "truck_type": "medium",
+    "status": "available",
+    "qa_flags": [],
+    "capacity_zscore": 1.2562885295843536,
+    "is_capacity_outlier": false
+  },
+  {
+    "truck_id": "T010",
+    "current_lat": 12.978659,
+    "current_lon": 77.588598,
+    "capacity_kg": 150,
+    "available_from_min": 0,
+    "available_to_min": 600,
+    "available_from": "08:00",
+    "available_to": "18:00",
+    "capabilities": [
+      "standard_delivery",
+      "dry_goods"
+    ],
+    "truck_type": "medium",
+    "status": "available",
+    "qa_flags": [],
+    "capacity_zscore": -1.0278724332962892,
+    "is_capacity_outlier": false
+  }
+]
